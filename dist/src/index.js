@@ -20,8 +20,8 @@ const PORT = process.env.PORT || 3500;
 const allowedOrigins = [
     "http://localhost:5173",
     "http://localhost:3000",
-    "https://farmer-market-1-front.vercel.app",
-    "https://farmer-market-1-front-easyjqdp0-peters-projects-122ba8b0.vercel.app"
+    "http://localhost:3500",
+    "https://farmer-market-original.vercel.app",
 ];
 // ORS middleware
 app.use((0, cors_1.default)({
