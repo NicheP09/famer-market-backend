@@ -23,8 +23,8 @@ const allowedOrigins = [
   "http://localhost:3000",
   "http://localhost:3500",
 
-
   "https://farmer-market-original.vercel.app",
+  "https://farmer-market-original-7vzlno6qa-peters-projects-122ba8b0.vercel.app"
 ];
 
 // ORS middleware
